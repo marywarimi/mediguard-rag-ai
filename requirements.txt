@@ -1,0 +1,12 @@
+python-dotenv
+ipykernel
+pandas
+streamlit
+chromadb
+google-genai
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-nvidia-ai-endpoints
+langchain-google-genai
