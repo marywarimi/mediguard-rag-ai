@@ -1,0 +1,14 @@
+FEVER AND TEMPERATURE CLINICAL GUIDELINE — Educational Use Only
+Temperature thresholds: Low-grade 37.5-38.0C. Moderate 38.1-39.0C. High 39.1-40.0C. Very high above 40C.
+Common causes: Viral infection most common with runny nose, sore throat, body aches.
+Bacterial infection with higher persistent fever. UTI with burning urination and flank pain.
+Meningitis with severe headache, stiff neck, photophobia, non-blanching rash.
+Special populations: Infants under 3 months any fever above 38C is an emergency.
+Elderly may not mount a fever even with serious infection.
+Immunocompromised and pregnant patients any fever requires prompt assessment.
+ESCALATION: Fever with stiff neck, severe headache, photophobia, or non-blanching rash.
+Fever with altered consciousness. Fever above 40C not responding to antipyretics.
+Any fever in infant under 3 months. Fever with difficulty breathing or signs of sepsis.
+TRIAGE: HIGH = fever plus stiff neck/rash/confusion, infant fever, very high fever. Call emergency services.
+MEDIUM = fever above 38.5C lasting over 3 days or fever in elderly. See doctor today.
+LOW = low-grade fever, well-tolerated, no alarming features in healthy adult. Rest and monitor.

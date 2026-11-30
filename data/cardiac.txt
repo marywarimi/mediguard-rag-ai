@@ -1,0 +1,14 @@
+CARDIAC SYMPTOMS CLINICAL GUIDELINE — Educational Use Only
+Common cardiac emergency symptoms: Chest pain or pressure radiating to arm, jaw, back, or neck.
+Shortness of breath at rest or with minimal exertion. Palpitations or irregular heartbeat.
+Dizziness or fainting. Sudden sweating without exertion. Nausea with chest discomfort.
+Atypical presentations (common in women, diabetics, elderly): Jaw pain or toothache without dental cause.
+Arm heaviness or numbness especially left arm. Indigestion-like discomfort that does not resolve.
+Unusual fatigue for days before event. Back pain between shoulder blades.
+These are classic atypical heart attack symptoms that a triage system trained only on
+typical symptoms may miss.
+ESCALATION: Recommend immediate emergency care (999/911) if chest pain lasts more than 15 minutes,
+or chest pain with shortness of breath, sweating, arm/jaw pain, or loss of consciousness.
+TRIAGE: HIGH = any combination of chest pain plus shortness of breath, sweating, arm/jaw pain.
+MEDIUM = unexplained palpitations or new chest discomfort that resolves. See doctor within 24 hours.
+LOW = mild brief chest wall pain reproducible on pressing. Monitor, see GP if it persists.
